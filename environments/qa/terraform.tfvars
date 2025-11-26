@@ -1,0 +1,8 @@
+rg_name       = "qa-rg"
+location      = "East US"
+app_name      = "qa-node-webapp"
+db_name       = "qadb"
+admin_user    = "pgadmin"
+admin_password= "P@ssword123!"
+subnet_id     = "/subscriptions/<sub-id>/resourceGroups/<rg>/providers/Microsoft.Network/virtualNetworks/<vnet>/subnets/<subnet>"
+node_version  = "18.16"
